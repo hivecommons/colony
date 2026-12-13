@@ -3,7 +3,7 @@ module github.com/hivecommons/colony
 go 1.26.11
 
 require (
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/time v0.16.0
 )
 
